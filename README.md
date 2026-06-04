@@ -29,7 +29,7 @@ Note that the optimizer will generate the optimzied model in the folder that con
 ## Citation
 
 ```
-@ARTICLE{10734316,
+@ARTICLE{chae:2025:tinymo,
   author={Chae, Byungchul and Heo, Seonyeong},
   journal={IEEE Embedded Systems Letters}, 
   title={TinyMo: Graph-Level Memory Optimizer for Tiny Machine Learning}, 
